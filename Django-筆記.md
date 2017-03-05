@@ -18,7 +18,6 @@ python manage.py shell
 
 
 INSTALLED_APPS = (
-
     'django.contrib.admin',
 
     'django.contrib.auth',
@@ -31,7 +30,5 @@ INSTALLED_APPS = (
 
     'django.contrib.staticfiles',
  
-    'app-name',
-
-)
+    'app-name',)
 
