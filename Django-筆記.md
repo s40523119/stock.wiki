@@ -15,6 +15,7 @@ python manage.py shell
 
 將app加到settings.py中的INSTALL_APPS中
 修改 mysite/mysite/settings.py
+
 INSTALLED_APPS = (
 
     'django.contrib.admin',
